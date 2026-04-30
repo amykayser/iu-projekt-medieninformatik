@@ -1,0 +1,27 @@
+[
+    {
+        "question": "Wie oft ist der FC Bayern München Deutscher Meister geworden?",
+        "options": ["20", "48", "34", "27"],
+        "answer": "34"
+    },
+    {
+        "question": "Wann ist der FC Bayern München in die Säbener Straße umgezogen?",
+        "options": ["1949", "2001", "1972", "1988"],
+        "answer": "1949"
+    },
+    {
+        "question": "Wie oft hat der FC Bayern München die UEFA Champions League gewonnen?",
+        "options": ["6", "5", "4", "3"],
+        "answer": "6"
+    },
+    {
+        "question": "Wer war der erste Präsident des FC Bayern München?",
+        "options": ["Franz John", "Kurt Landauer", "Uli Hoeneß", "Herbert Hainer"],
+        "answer": "Franz John"
+    },
+    {
+        "question": "Mit welchem Trainer gewann der FC Bayern München das historische Triple im Jahr 2013?",
+        "options": ["Jupp Heynckes", "Pep Guardiola", "Carlo Ancelotti", "Ottmar Hitzfeld"],
+        "answer": "Jupp Heynckes"
+    }
+]

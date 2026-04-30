@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Klaus Augenthaler",
+    "title": "Der Libero",
+    "image": "assets/img/augenthaler_ima_170687.jpg.jpg"
+  },
+  {
+    "name": "Franz Beckenbauer",
+    "title": "Der Kaiser",
+    "image": "assets/img/beckenbauer_ima_210566.jpg.jpg"
+  },
+  {
+    "name": "Paul Breitner",
+    "title": "Der Stratege",
+    "image": "assets/img/breitner_ima_150881.jpg.jpg"
+  },
+  {
+    "name": "Stefan Effenberg",
+    "title": "Der Cheffe",
+    "image": "assets/img/effenberg_ima_200500.jpg.jpg"
+  },
+  {
+    "name": "Giovane Elber",
+    "title": "Der Samba-Stürmer",
+    "image": "assets/img/elber_ima_110801.jpg.jpg"
+  },
+  {
+    "name": "Konrad Heidkamp",
+    "title": "Der erste Meister",
+    "image": "assets/img/conny-heidkamp003.jpg.jpg" 
+  },
+  {
+    "name": "Uli Hoeneß",
+    "title": "Der Macher",
+    "image": "assets/img/hoeness_ima_120674.jpg.jpg"
+  },
+  {
+    "name": "Oliver Kahn",
+    "title": "Der Titan",
+    "image": "assets/img/kahn_get_190501.jpg.jpg"
+  },
+  {
+    "name": "Philipp Lahm",
+    "title": "Der Zuverlässige",
+    "image": "assets/img/lahm_ima_250513.jpg.jpg"
+  },
+  {
+    "name": "Bixente Lizarazu",
+    "title": "Der Titelsammler",
+    "image": "assets/img/lizarazu_ima_130506.jpg.jpg"
+  },
+  {
+    "name": "Sepp Maier",
+    "title": "Die Katze",
+    "image": "assets/img/maier_ima_1975.jpg.jpg"
+  },
+  {
+    "name": "Lothar Matthäus",
+    "title": "Der Leitwolf",
+    "image": "assets/img/matthaeus_ima_070594.jpg.jpg"
+  },
+  {
+    "name": "Gerd Müller",
+    "title": "Der Bomber",
+    "image": "assets/img/mueller_ima_160869.jpg.jpg"
+  }
+]
